@@ -1,5 +1,5 @@
-Turn print-run.xlsx into a simple print quote app for someone taking an order on their phone. Let them type a quantity and see the subtotal, tax and total. Start with the saved quantity.
+Turn print-run-choices.xlsx into a small print quote app I can use at the counter. Let me pick a quantity from the same dropdown as Excel or type one myself. Start with the saved quantity and show the subtotal, tax and total.
 
-Use the formulas and number formats from the sheet. Read the quantity cell's Excel data validation and reuse its Stop alert when an entry fails. Match the heading, input and total colors and the typeface in the workbook. Tell me which cell and rule you found.
+Use the worksheet formulas and the quantity cell's validation list. If I type a quantity outside the list, show the workbook's Stop title and message. Use the same colors and font for the heading, input and total.
 
-Keep this version in Preview. Do not publish or share it.
+Keep it in Preview. Do not publish or share it.

@@ -1,5 +1,5 @@
 # Prototype a print quote app in Excel
 
-Open print-run.xlsx in desktop Excel and look at the Print quote sheet. Select C4 and choose Data > Data Validation to inspect the quantity rule and its Stop alert.
+Open print-run-choices.xlsx in desktop Excel. Select C4 on the Print quote sheet and open Data > Data Validation. Settings shows the five quantities. Error Alert contains the message the counter staff should see for an invalid order.
 
-In Microsoft 365 Copilot Code for work, attach print-run.xlsx in a new session and paste the text in prompt.md. Compare the app with Excel at 75 and 100 copies. Type 80 directly into each to compare their alerts.
+Open [Copilot Code for work](https://copilot.cloud.microsoft/code). Attach the workbook to a new session and paste the text from prompt.md. Pick 100 copies and compare the total with Excel. Then type 80 directly into the quantity box and compare the two Stop messages.
